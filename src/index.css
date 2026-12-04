@@ -1,0 +1,12 @@
+*, *::before, *::after { box-sizing: border-box; }
+html, body, #root { margin: 0; min-height: 100%; }
+body {
+  font-family: 'Fredoka', ui-rounded, 'Arial Rounded MT Bold', system-ui, sans-serif;
+  color: #2b2233;
+  background:
+    radial-gradient(circle at 20% 10%, #fff3d6 0, transparent 40%),
+    radial-gradient(circle at 90% 80%, #ffe0ec 0, transparent 45%),
+    #fdf6e9;
+  -webkit-font-smoothing: antialiased;
+}
+button { font: inherit; color: inherit; cursor: pointer; }
